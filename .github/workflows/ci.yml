@@ -298,7 +298,7 @@ jobs:
           limit-severities-for-sarif: true
 
       - name: Subir el informe
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: trivy-${{ matrix.target }}.sarif
           category: trivy-${{ matrix.target }}
